@@ -20,7 +20,7 @@ A 股财经新闻分析 Skill — 采集 → AI 自主分析 → PandaAI 多维�
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://www.python.org/)
 [![akshare](https://img.shields.io/badge/akshare-latest-green)](https://github.com/akfamily/akshare)
-[![license](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE.txt)
+[![license](https://img.shields.io/badge/license-GPL--3.0--only-blue)](LICENSE)
 
 ---
 
@@ -266,4 +266,10 @@ cp .env.example .env
 
 ## 📄 许可证
 
-Apache 2.0
+本次调整了许可和发行说明，原始许可保留在 [LICENSE.txt](LICENSE.txt)。
+
+## 发行与维护
+
+本发行包按 [GPL-3.0-only](LICENSE) 分发。原项目的 [Apache-2.0](LICENSE.txt) 许可与版权声明保留。第三方依赖和数据仍受各自条款约束。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+[English](README.en.md) · [Cursor、Claude Code、Codex、Hermes 与 OpenClaw 加载说明](agents/portable-loader.md)
