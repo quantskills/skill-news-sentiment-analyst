@@ -1,6 +1,7 @@
 ---
 name: news-sentiment-analyst
 description: A-share financial news analyst. Collects news from 3 sources (Eastmoney/Futu/Tonghuashun), analyzes each news to identify affected stocks/sectors using AI knowledge, cross-validates with PandaAI real-time price/volume/amplitude/margin/industry data. Outputs investment bank-style terminal report + Parquet. Use when user asks to analyze A-share news, understand what stocks are affected by today's news, or get a structured market overview.
+license: GPL-3.0-only
 ---
 
 # News Sentiment Analyst
@@ -185,3 +186,9 @@ python scripts/reporter.py \
 - PandaAI 为可选项，未配置时跳过验证步骤
 - 新闻为实时快照，不含历史数据
 - `.env` 文件已 gitignore
+
+This distribution updates package metadata and licensing on 2026-12-23. Original attribution is in [LICENSE.txt](LICENSE.txt).
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。
